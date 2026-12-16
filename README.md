@@ -20,8 +20,10 @@
 <img width="2560" height="1268" alt="image" src="https://github.com/user-attachments/assets/dd58f1fa-462c-42ae-a88e-03171d1399a0" />
 
 # 大文件管理与传输(远程传输，不需要使用U盘下载后再传输)
-<img width="1364" height="2175" alt="image" src="https://github.com/user-attachments/assets/f8108c19-5912-4069-8b64-4c287544c9a7" />
-<img width="1303" height="795" alt="image" src="https://github.com/user-attachments/assets/77858e0b-d2e9-4771-bde9-712e386851b1" />
+<img width="1513" height="1157" alt="image" src="https://github.com/user-attachments/assets/b94b6d89-4b1a-4b13-8209-d4d20825b8a9" />
+<img width="734" height="566" alt="image" src="https://github.com/user-attachments/assets/f279c5bc-4320-45da-9eab-b26d4626fe59" />
+
+
 
 
 
