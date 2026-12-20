@@ -17,7 +17,8 @@
 <img width="2560" height="1272" alt="image" src="https://github.com/user-attachments/assets/ad796703-5d03-4db5-9370-2e833de4f363" />
 
 # 实验与资源管理
-<img width="2560" height="1268" alt="image" src="https://github.com/user-attachments/assets/dd58f1fa-462c-42ae-a88e-03171d1399a0" />
+<img width="2561" height="1265" alt="image" src="https://github.com/user-attachments/assets/3c1a1022-b355-4c2c-9679-63cc7e54b0c0" />
+
 
 # 大文件管理与传输(远程传输，不需要使用U盘下载后再传输)
 <img width="1513" height="1157" alt="image" src="https://github.com/user-attachments/assets/b94b6d89-4b1a-4b13-8209-d4d20825b8a9" />
