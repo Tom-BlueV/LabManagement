@@ -10,11 +10,11 @@
 - 硬盘: 系统盘 1块(容量≥48 GB)
         数据盘 ≥ 3块
  
-# 用户统一管理
+# 用户统登录/一管理
+<img width="2560" height="1270" alt="image" src="https://github.com/user-attachments/assets/88a30e38-e67a-4257-ae35-fc7ac1dc3b60" />
+
 <img width="2560" height="1175" alt="image" src="https://github.com/user-attachments/assets/a35cc8c1-a564-4722-9e56-ce7d9757fcd8" />
 
-# 统一身份认证
-<img width="2560" height="1272" alt="image" src="https://github.com/user-attachments/assets/ad796703-5d03-4db5-9370-2e833de4f363" />
 
 # 实验与资源管理
 <img width="2557" height="1271" alt="image" src="https://github.com/user-attachments/assets/f15040b8-6035-4d3c-9b33-acd0b0efe112" />
